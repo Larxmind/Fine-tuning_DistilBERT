@@ -1,0 +1,28 @@
+# Entornos virtuales
+.fine/
+venv/
+env/
+bin/
+lib/
+include/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Resultados del entrenamiento (Hugging Face)
+# No subimos 'results' ni 'runs' porque contienen los pesos del modelo (.bin/.safetensors)
+# que son muy pesados para Git.
+results/
+runs/
+checkpoint-*/
+
+# Datos y configuración de IDE
+.vscode/
+.idea/
+.ipynb_checkpoints/
+*.log
+
+# Archivos de sistema
+.DS_Store

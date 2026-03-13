@@ -1,0 +1,61 @@
+text,label
+Enciende las luces del aula 1,0
+Apaga el proyector,0
+Desactiva las luces del pasillo,0
+Ilumina el salón de actos,0
+Hay poca luz en la biblioteca,0
+Enciende los focos del patio,0
+Apaga todas las luces al salir,0
+Pon las luces al 50%,0
+Está muy oscuro en el aula 3,0
+Quita la luz del laboratorio,0
+Enciende la lámpara de la mesa,0
+Luz máxima en el comedor,0
+Apaga el alumbrado exterior,0
+Activa el modo lectura en la sala,0
+No veo nada en el taller,0
+Enciende los LED de la pizarra,0
+Apaga las luces de emergencia,0
+Iluminación tenue en el aula magna,0
+Dale más brillo a las bombillas,0
+Corta la electricidad de los focos,0
+Abre la puerta de secretaría,1
+Cierra las persianas del laboratorio,1
+Apertura automática de la entrada,1
+Bloquea el acceso al taller,1
+Cierra el portón del garaje,1
+Abre la ventana de la oficina,1
+Cierra con llave el aula magna,1
+Baja las persianas de clase,1
+Desbloquea la puerta principal,1
+Cierra la entrada del gimnasio,1
+Sube la persiana del aula 4,1
+Abre el cerrojo del almacén,1
+Cierra todas las salidas,1
+Abre la puerta del ascensor,1
+Baja los estores del salón,1
+Asegura las ventanas del segundo piso,1
+Abre la verja del jardín,1
+Cierra el acceso a la azotea,1
+Permite la entrada en el aula 2,1
+Bloquea las taquillas del vestuario,1
+Pon la calefacción a 22 grados,2
+Baja la temperatura de la biblioteca,2
+Hace mucho frío en el aula,2
+Sube el termostato dos grados,2
+Enciende el aire acondicionado,2
+Apaga la calefacción del pasillo,2
+"Me aso de calor, pon el aire",2
+Ajusta la temperatura a 20 grados,2
+Refresca el aula de informática,2
+Hace calor en el despacho,2
+Apaga el radiador,2
+Pon el ventilador a tope,2
+Climatiza la sala de profesores,2
+El termostato marca mucho frío,2
+Sube la calefacción del baño,2
+Hace una temperatura insoportable,2
+Activa el modo invierno,2
+Desconecta el aire del laboratorio,2
+Enfría el ambiente un poco,2
+Pon el clima en modo automático,2
